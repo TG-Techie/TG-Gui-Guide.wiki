@@ -5,7 +5,7 @@ TG-Gui is a framework meant to make writing graphical user interfaces easy. It i
 
 ### Index
 - Using TG-Gui
-    - [How To Install](https://github.com/TG-Techie/TG-Gui-Guide/wiki/How-To-Install)
+    - [How To Install](How-To-Install.md)
     - [How To Use](https://github.com/TG-Techie/TG-Gui-Guide/wiki/How-To-Use)
 - Example (todo)
 - The Standard library (todo)
