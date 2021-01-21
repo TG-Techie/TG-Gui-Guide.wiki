@@ -10,9 +10,4 @@ TG-Gui is a framework meant to make writing graphical user interfaces easy. It i
 - Example (todo)
 - The Standard library (todo)
 - Setting Up f0r New Devices (todo)
-    - CircuitPython (todo)
-    - macOS (todo)
-    - Linux (todo)
-    - Windows (todo)
-    - adding new platforms (todo)
-- 
+ 
