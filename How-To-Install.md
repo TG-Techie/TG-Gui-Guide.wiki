@@ -1,4 +1,4 @@
-### All
+## All
 All versions of TG-Gui have at least two dependencies.
 - [TG-Gui core](https://github.com/TG-Techie/TG-Gui-Core)
 - TG-Gui standard library 
@@ -10,18 +10,18 @@ The standard library is what bridges the gap between TG-Gui and the platform you
 - Linux: Not Implemented
 - Windows: Not Implemented
 
-### CircuitPython
+## CircuitPython
 CircuitPython devices require an additional step, any given board needs a 'driver' to make calls to hardware and setup the root of the widget tree. there is a pre-written driver for the Adafruit PyPortal on Github [here](https://github.com/TG-Techie/TG-Gui-PyPortal).
 
 If your board does not have a 'driver' yet you can either adapt an existing one or see [setting up a new device]()
 
-### macOS/Linux
+## macOS/Linux
 Not yet implemented!
 ```shell
 pip install TG-Gui
 ```
 
-### Windows
+## Windows
 Not yet implemented!
 ```shell
 pip install TG-Gui
